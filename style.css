@@ -1,0 +1,136 @@
+/* Import Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* Global */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #cfd8dc; /* Mist Gray */
+  color: #2e4d3d; /* Evergreen */
+}
+
+/* Header */
+header {
+  background: #2e4d3d; /* Evergreen */
+  padding: 1em;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 2em;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 1.1em;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #8b3e3e; /* Mountain Maroon */
+}
+
+/* Main Content */
+main {
+  padding: 2em;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.85);
+  margin: 2em auto;
+  border-radius: 12px;
+  max-width: 90%;
+  box-shadow: 0 0 20px rgba(46, 77, 61, 0.2);
+}
+
+/* Gallery */
+.gallery {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5em;
+  margin-bottom: 2em;
+}
+
+.gallery a h3 {
+  color: #ffffff;
+  background: #2e4d3d;
+  padding: 10px 20px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  font-size: 1.1em;
+}
+
+.gallery a h3:hover {
+  background: #8b3e3e;
+  color: #fff;
+  box-shadow: 0 0 10px #2e4d3d;
+  cursor: pointer;
+}
+
+/* Sections */
+section {
+  margin-top: 3em;
+  background: #f0f4f5;
+  padding: 1.5em;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(46, 77, 61, 0.2);
+}
+
+/* Food & Festival Cards */
+.food-gallery, .festival-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2em;
+  margin-top: 2em;
+}
+
+.food-card, .festival-card {
+  background: #ffffff;
+  border: 2px solid #8b3e3e;
+  padding: 1em;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.food-card:hover, .festival-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(46, 77, 61, 0.3);
+}
+
+.food-card img, .festival-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 0.5em;
+}
+
+/* Typography */
+h1, h2 {
+  color: #2e4d3d;
+}
+
+h3 {
+  color: #8b3e3e; /* New Accent */
+}
+
+p {
+  color: #333;
+}
+
+/* List Styles (About page) */
+ul li {
+  list-style: none;
+  font-size: 1.1em;
+  margin: 0.5em 0;
+  color: #2e4d3d;
+}
